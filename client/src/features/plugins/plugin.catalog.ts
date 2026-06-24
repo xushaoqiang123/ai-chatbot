@@ -1,0 +1,66 @@
+import type { PluginManifest } from './plugin.types';
+
+export const builtInPlugins: PluginManifest[] = [
+  {
+    id: 'web-search',
+    name: '联网搜索',
+    description: '发送消息前获取公开网页摘要，让 AI 回答更贴近实时信息。',
+    category: 'chat',
+    version: '1.0.0',
+    author: 'AI Chatbot',
+    capabilities: ['网页搜索', '天气兜底', '搜索上下文注入'],
+    builtIn: true,
+  },
+  {
+    id: 'document-qa',
+    name: '文件上传与文档问答',
+    description: '上传 PDF、Word、Markdown、TXT 文档后，围绕文档内容提问。',
+    category: 'knowledge',
+    version: '1.0.0',
+    author: 'AI Chatbot',
+    capabilities: ['文件解析', '文档摘要', '文档问答'],
+    builtIn: true,
+  },
+  {
+    id: 'knowledge-base',
+    name: '知识库管理',
+    description: '创建个人知识库，上传文档，并在聊天时选择知识库参与回答。',
+    category: 'knowledge',
+    version: '1.0.0',
+    author: 'AI Chatbot',
+    capabilities: ['知识库', '文档管理', '上下文注入'],
+    builtIn: true,
+  },
+  {
+    id: 'multi-agent',
+    name: '多 Agent 协作',
+    description: '由需求分析、方案设计、风险审查等 Agent 分工思考，再汇总最终答案。',
+    category: 'chat',
+    version: '1.0.0',
+    author: 'AI Chatbot',
+    capabilities: ['多角色分析', '协作汇总', '复杂问题增强'],
+    builtIn: true,
+  },
+  {
+    id: 'voice',
+    name: '语音输入与播报',
+    description: '使用浏览器语音能力进行中文语音输入，并朗读 AI 回复。',
+    category: 'productivity',
+    version: '1.0.0',
+    author: 'AI Chatbot',
+    capabilities: ['语音输入', '语音播报', '浏览器 Web Speech API'],
+    builtIn: true,
+  },
+  {
+    id: 'html-artifact',
+    name: 'HTML 产物预览',
+    description: '识别 AI 回复中的完整 HTML 代码块，提供预览和下载入口。',
+    category: 'artifact',
+    version: '1.0.0',
+    author: 'AI Chatbot',
+    capabilities: ['HTML 预览', 'HTML 下载', '代码产物'],
+    builtIn: true,
+  },
+];
+
+export const defaultEnabledPluginIds = builtInPlugins.map((plugin) => plugin.id);

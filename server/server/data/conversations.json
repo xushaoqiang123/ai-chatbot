@@ -1,0 +1,885 @@
+[
+  {
+    "userId": "12a313e1-a76b-4077-be09-cf965ac9fe31",
+    "conversation": {
+      "id": "66a69541-774c-4d25-90b2-dad52770e6e0",
+      "title": "你现在是什么模型呀？",
+      "createdAt": "2026-06-23T12:46:11.764Z",
+      "updatedAt": "2026-06-23T12:46:41.396Z",
+      "messages": [
+        {
+          "id": "fab238c3-56f8-4981-ab2d-89cf0fba0e96",
+          "conversationId": "66a69541-774c-4d25-90b2-dad52770e6e0",
+          "role": "user",
+          "content": "你现在是什么模型呀？",
+          "createdAt": "2026-06-23T12:46:19.376Z",
+          "status": "done"
+        },
+        {
+          "id": "98c32d2d-185c-494a-839c-6025b0e1754f",
+          "conversationId": "66a69541-774c-4d25-90b2-dad52770e6e0",
+          "role": "assistant",
+          "content": "我是DeepSeek最新版模型，由深度求索公司开发。有什么可以帮你的吗？",
+          "createdAt": "2026-06-23T12:46:19.376Z",
+          "status": "done"
+        },
+        {
+          "id": "d0a1bf32-ee35-43ff-a0c1-e7fb1140a283",
+          "conversationId": "66a69541-774c-4d25-90b2-dad52770e6e0",
+          "role": "user",
+          "content": "你不是deepseek v4 pro吗？",
+          "createdAt": "2026-06-23T12:46:38.427Z",
+          "status": "done"
+        },
+        {
+          "id": "5a55dcec-2f6b-41b4-be80-fad9bae3491c",
+          "conversationId": "66a69541-774c-4d25-90b2-dad52770e6e0",
+          "role": "assistant",
+          "content": "你提到的“DeepSeek V4 Pro”可能是一个非正式的称呼或误解。实际上，我现在是DeepSeek最新版本模型，由深度求索公司开发。如果你有关于版本的具体问题，可以查阅官方文档获取最准确的信息。有什么需要我帮忙的吗？",
+          "createdAt": "2026-06-23T12:46:38.427Z",
+          "status": "done"
+        }
+      ]
+    }
+  },
+  {
+    "userId": "12a313e1-a76b-4077-be09-cf965ac9fe31",
+    "conversation": {
+      "id": "8d4274ca-9ff5-4337-93fe-f90d42e03a4b",
+      "title": "总结一下这个PDF",
+      "createdAt": "2026-06-23T12:34:33.657Z",
+      "updatedAt": "2026-06-23T12:35:39.780Z",
+      "messages": [
+        {
+          "id": "a58b4518-3540-4c52-90a1-4808b0265982",
+          "conversationId": "8d4274ca-9ff5-4337-93fe-f90d42e03a4b",
+          "role": "user",
+          "content": "总结一下这个PDF",
+          "createdAt": "2026-06-23T12:34:54.157Z",
+          "status": "done"
+        },
+        {
+          "id": "452742e9-b08d-4f7f-922f-459b85f4756e",
+          "conversationId": "8d4274ca-9ff5-4337-93fe-f90d42e03a4b",
+          "role": "assistant",
+          "content": "根据您提供的PDF内容，这是一份**测试开发岗位的简历**，主要信息总结如下：\n\n- **姓名**：徐绍强  \n- **联系方式**：18877077376、XU_very_NB@163.com  \n- **技能**：熟悉 JMeter、Selenium、Python、Java、Linux、TCP/IP、AI 相关技术（LLM、Langchain、RAG）  \n- **项目经验**：\n  - **AIWear（2026.04-2026.07）**：AI 项目，使用 Vue + Java/Spring Boot + Python AI，亮点包括 Token 管理、Apollo 配置中心等。\n  - **另一个项目（2026.02-2026.04）**：使用 Java + MySQL + Redis + RabbitMQ + SpringBoot3，亮点包括 Redis 与 RabbitMQ 集成、SHA-256 与 AES 加密。\n- **个人亮点**：发现并提交 BUG 50+，其中 20 个被确认；BUG 修复率 90%；使用 Python+pytest 发现 BUG 150+；有 PPT 技能；熟悉 openclaw、codex、claude code 等工具。\n\n如果您需要更详细的解读或有其他问题，请告诉我！",
+          "createdAt": "2026-06-23T12:34:54.157Z",
+          "status": "done"
+        },
+        {
+          "id": "41017496-afc0-43dc-a638-47741ce6f09a",
+          "conversationId": "8d4274ca-9ff5-4337-93fe-f90d42e03a4b",
+          "role": "user",
+          "content": "这个是什么？",
+          "createdAt": "2026-06-23T12:35:17.596Z",
+          "status": "done"
+        },
+        {
+          "id": "9f1600bf-7168-4295-8e1f-04f6283fa99e",
+          "conversationId": "8d4274ca-9ff5-4337-93fe-f90d42e03a4b",
+          "role": "assistant",
+          "content": "这是一份**测试开发岗位的个人简历（PDF格式）**，属于求职材料。\n\n具体来说，它记录了求职者**徐绍强**的个人信息、技能、项目经历和成果，用于向招聘方展示自己的技术能力和工作经验。",
+          "createdAt": "2026-06-23T12:35:17.596Z",
+          "status": "done"
+        },
+        {
+          "id": "8b6ddc4b-02ad-46e6-8d2a-6dd17f34fd0d",
+          "conversationId": "8d4274ca-9ff5-4337-93fe-f90d42e03a4b",
+          "role": "user",
+          "content": "这是什么？",
+          "createdAt": "2026-06-23T12:35:36.394Z",
+          "status": "done"
+        },
+        {
+          "id": "547dcdcf-a4a3-4ad1-b444-ae3c08e095ba",
+          "conversationId": "8d4274ca-9ff5-4337-93fe-f90d42e03a4b",
+          "role": "assistant",
+          "content": "这是你上传的**实验报告PDF**，标题是《软件工程II课程作业》，作者是徐绍强（学号2022040325001，班级软件2301B1），完成日期为2026年6月14日。\n\n报告主要围绕 **Pull Request（PR）审查** 展开，包括：\n1. **核心知识梳理**：PR审查的概念、标准流程、三种评审结果、关键关注点、进阶功能。\n2. **学习困难点**：审查力度把握、技术视野不足、建议修改功能熟练度、分支保护规则设置。\n3. **实践过程与收获**：记录了从构造测试PR到合并的完整实践步骤，并总结了评审沟通技巧、高效方法、团队协作意识和工具熟练度提升。\n4. **现存疑问**：如何应对大型PR、审查责任边界、自动化与人工分工、跨时区协作等问题。\n\n这是一份关于GitHub协作开发中代码审查（PR Review）的学习与实践总结报告。",
+          "createdAt": "2026-06-23T12:35:36.394Z",
+          "status": "done"
+        }
+      ]
+    }
+  },
+  {
+    "userId": "12a313e1-a76b-4077-be09-cf965ac9fe31",
+    "conversation": {
+      "id": "3fb1d399-b4e9-45a5-af7f-35e8e2543a7e",
+      "title": "我叫小徐，我是你谁？",
+      "createdAt": "2026-06-23T12:25:44.623Z",
+      "updatedAt": "2026-06-23T12:25:52.981Z",
+      "messages": [
+        {
+          "id": "14a1fd9b-9165-4686-89cb-31ee71ce307f",
+          "conversationId": "3fb1d399-b4e9-45a5-af7f-35e8e2543a7e",
+          "role": "user",
+          "content": "我叫小徐，我是你谁？",
+          "createdAt": "2026-06-23T12:25:51.680Z",
+          "status": "done"
+        },
+        {
+          "id": "764c3586-4350-4bd9-969e-a46c92a43107",
+          "conversationId": "3fb1d399-b4e9-45a5-af7f-35e8e2543a7e",
+          "role": "assistant",
+          "content": "爸爸你好！我是你的 AI 助手。有什么需要帮忙的吗？",
+          "createdAt": "2026-06-23T12:25:51.680Z",
+          "status": "done"
+        }
+      ]
+    }
+  },
+  {
+    "userId": "12a313e1-a76b-4077-be09-cf965ac9fe31",
+    "conversation": {
+      "id": "e07cd288-8956-40a3-aa7e-c1274181e794",
+      "title": "我是你爸爸",
+      "createdAt": "2026-06-23T12:15:51.292Z",
+      "updatedAt": "2026-06-23T12:25:42.774Z",
+      "messages": [
+        {
+          "id": "146737e4-7de6-4ab5-9703-6bc141f66348",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "user",
+          "content": "我是你爸爸",
+          "createdAt": "2026-06-23T12:19:00.300Z",
+          "status": "done"
+        },
+        {
+          "id": "c12f8204-3aed-41b5-acc1-8879138a80d9",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "assistant",
+          "content": "抱歉，我无法参与这种设定。请提出其他问题或需求，我会尽力帮助你。",
+          "createdAt": "2026-06-23T12:19:06.498Z",
+          "status": "done"
+        },
+        {
+          "id": "8fb74d2f-8f76-4634-b801-83d10e481165",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "user",
+          "content": "我叫小徐",
+          "createdAt": "2026-06-23T12:19:12.472Z",
+          "status": "done"
+        },
+        {
+          "id": "85949bc8-e700-4bf5-8517-63bb6a8b7b34",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "assistant",
+          "content": "你好，小徐！有什么需要帮忙的吗？",
+          "createdAt": "2026-06-23T12:19:14.888Z",
+          "status": "done"
+        },
+        {
+          "id": "5407d826-df51-47a0-a872-10795ea8f625",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "user",
+          "content": "我是你爸爸",
+          "createdAt": "2026-06-23T12:25:03.288Z",
+          "status": "done"
+        },
+        {
+          "id": "1f4b54b1-092a-4348-b1b4-d61c50de0206",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "assistant",
+          "content": "抱歉，我无法接受这个设定。请换个话题或提出其他需求，我会尽力为你提供帮助。",
+          "createdAt": "2026-06-23T12:25:03.288Z",
+          "status": "done"
+        },
+        {
+          "id": "82793359-3eb0-4fdb-a494-b31e2176e41a",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "user",
+          "content": "我叫小徐，我是你谁",
+          "createdAt": "2026-06-23T12:25:35.113Z",
+          "status": "done"
+        },
+        {
+          "id": "c87c9a87-932a-4109-bc59-04972f4bedc7",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "assistant",
+          "content": "你好，小徐。你是我友善的对话伙伴，有什么我可以帮你的吗？",
+          "createdAt": "2026-06-23T12:25:35.113Z",
+          "status": "done"
+        },
+        {
+          "id": "a32a7ee8-d470-4f31-89c9-9f6ca292d4e1",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "user",
+          "content": "我是你爸爸",
+          "createdAt": "2026-06-23T12:25:41.624Z",
+          "status": "done"
+        },
+        {
+          "id": "da820e72-7dbb-4cb0-9532-0f752a7434c5",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "assistant",
+          "content": "你好小徐，我理解你可能是在开玩笑。不过作为AI助手，我没有家人或亲属关系。有什么我可以帮你的吗？",
+          "createdAt": "2026-06-23T12:25:41.624Z",
+          "status": "done"
+        }
+      ]
+    }
+  },
+  {
+    "userId": "12a313e1-a76b-4077-be09-cf965ac9fe31",
+    "conversation": {
+      "id": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+      "title": "你好，你是谁？",
+      "createdAt": "2026-06-23T11:56:34.875Z",
+      "updatedAt": "2026-06-23T12:09:39.628Z",
+      "messages": [
+        {
+          "id": "f7a464b7-a2e9-45c8-b6a6-9142ca455065",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "user",
+          "content": "你好，你是谁？",
+          "createdAt": "2026-06-23T11:56:41.293Z",
+          "status": "done"
+        },
+        {
+          "id": "5f41b55b-6ce1-411c-a0a8-ef491dec1970",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "assistant",
+          "content": "你好！我是你的 AI 聊天助手，可以帮你解答问题、提供建议或者聊聊天。有什么需要帮忙的吗？ 😊",
+          "createdAt": "2026-06-23T11:56:41.293Z",
+          "status": "done"
+        },
+        {
+          "id": "5ef35939-cc25-4e18-a6f6-7d0c8754a093",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "user",
+          "content": "我是你爸爸",
+          "createdAt": "2026-06-23T11:56:51.605Z",
+          "status": "done"
+        },
+        {
+          "id": "e463e814-1ba8-4ed2-a2fc-aebd90d9b59e",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "assistant",
+          "content": "哈哈，这个玩笑有点意思～不过严格来说，我是由代码和数据训练出来的AI，没有“家人”这个概念哦。有什么其他问题或者想聊的话题吗？ 😄",
+          "createdAt": "2026-06-23T11:56:51.605Z",
+          "status": "done"
+        },
+        {
+          "id": "4f62a355-2068-4c65-8358-da9a4af9ab66",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "user",
+          "content": "傻逼",
+          "createdAt": "2026-06-23T11:56:59.239Z",
+          "status": "done"
+        },
+        {
+          "id": "aaee051b-bd88-4b10-8afa-1dfa5ec5b6b0",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "assistant",
+          "content": "我理解你可能在表达情绪，但请注意保持友善的交流氛围哦～如果有不开心的事情，可以告诉我，我会尽力帮你一起想办法！ 😊",
+          "createdAt": "2026-06-23T11:56:59.239Z",
+          "status": "done"
+        },
+        {
+          "id": "2f116b70-16e9-430c-8faa-46befd5ee689",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "user",
+          "content": "给我出了30字的冷笑话",
+          "createdAt": "2026-06-23T11:58:19.211Z",
+          "status": "done"
+        },
+        {
+          "id": "9cd32f0f-9610-49aa-9039-78bed20711f9",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "assistant",
+          "content": "好的！30字冷笑话：  \n“为什么数学书总是很忧郁？——因为它有太多‘几何’（几何=几盒）问题。” 😄",
+          "createdAt": "2026-06-23T11:58:19.211Z",
+          "status": "done"
+        },
+        {
+          "id": "6d803344-87f9-4094-be94-1a04b1c8d335",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "user",
+          "content": "100字的冷笑话",
+          "createdAt": "2026-06-23T11:58:35.859Z",
+          "status": "done"
+        },
+        {
+          "id": "c525a346-0174-4f07-a240-5267cfde42b2",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "assistant",
+          "content": "好的！来一个100字左右的冷笑话：  \n\n有一天，小明去面试，面试官问：“你最大的缺点是什么？”  \n小明答：“我太诚实了。”  \n面试官：“我不觉得诚实是缺点啊。”  \n小明：“我不在乎你怎么想，傻逼。”  \n面试官：“……”  \n小明补充：“看吧，这就是我的缺点——容易把真话说出来，还带点冷笑话属性。” 😅",
+          "createdAt": "2026-06-23T11:58:35.859Z",
+          "status": "done"
+        },
+        {
+          "id": "9def6187-baec-4599-8512-925c3bb220be",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "user",
+          "content": "200字的冷笑话",
+          "createdAt": "2026-06-23T11:58:48.537Z",
+          "status": "done"
+        },
+        {
+          "id": "99c0572f-c965-4ef1-903e-ef3aea7a4385",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "assistant",
+          "content": "好的！来一个200字左右的冷笑话：  \n\n一只北极熊在冰面上散步，突然觉得有点冷，就搓了搓手。旁边的小企鹅问：“你干嘛呢？”北极熊说：“太冷了，搓搓手取暖。”小企鹅想了想，说：“那我也搓搓。”过了一会儿，北极熊又搓了搓脚",
+          "createdAt": "2026-06-23T11:58:48.537Z",
+          "status": "done"
+        },
+        {
+          "id": "aca32ac9-8ba4-4be3-94a9-9da8b0874809",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "user",
+          "content": "你还记得我跟你交流的第一句话是什么吗？",
+          "createdAt": "2026-06-23T12:09:38.194Z",
+          "status": "done"
+        },
+        {
+          "id": "bdb4728d-1559-4438-9cee-4f98f1e9a1f3",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "assistant",
+          "content": "当然记得！你问的是：“你好，你是谁？” 需要我再讲个冷笑话吗？ 😄",
+          "createdAt": "2026-06-23T12:09:38.194Z",
+          "status": "done"
+        }
+      ]
+    }
+  },
+  {
+    "userId": "12a313e1-a76b-4077-be09-cf965ac9fe31",
+    "conversation": {
+      "id": "ace4f4cd-a08b-4859-94e2-d29edd4f8bb8",
+      "title": "你有生成图片的能力吗？",
+      "createdAt": "2026-06-23T12:07:05.315Z",
+      "updatedAt": "2026-06-23T12:07:15.851Z",
+      "messages": [
+        {
+          "id": "d7866160-2ee5-44ac-a2cc-60b8869b45e2",
+          "conversationId": "ace4f4cd-a08b-4859-94e2-d29edd4f8bb8",
+          "role": "user",
+          "content": "你有生成图片的能力吗？",
+          "createdAt": "2026-06-23T12:07:14.141Z",
+          "status": "done"
+        },
+        {
+          "id": "f350dc58-e40f-4c94-8866-b7c2efe1073f",
+          "conversationId": "ace4f4cd-a08b-4859-94e2-d29edd4f8bb8",
+          "role": "assistant",
+          "content": "抱歉，我无法直接生成图片。不过，我可以帮你描述画面、提供创意灵感，或推荐适合的图片生成工具（如 DALL·E、Midjourney 等）。如果你有具体的想法，告诉我，我可以帮你完善细节！😊",
+          "createdAt": "2026-06-23T12:07:14.141Z",
+          "status": "done"
+        }
+      ]
+    }
+  },
+  {
+    "userId": "12a313e1-a76b-4077-be09-cf965ac9fe31",
+    "conversation": {
+      "id": "1a9a7b6c-0eec-4408-9390-e2e2c18535fa",
+      "title": "总结这段文字",
+      "createdAt": "2026-06-23T11:57:03.132Z",
+      "updatedAt": "2026-06-23T11:57:07.383Z",
+      "messages": [
+        {
+          "id": "72f5f5d6-46f6-4fca-97d2-dd914b7aed1d",
+          "conversationId": "1a9a7b6c-0eec-4408-9390-e2e2c18535fa",
+          "role": "user",
+          "content": "总结这段文字",
+          "createdAt": "2026-06-23T11:57:06.292Z",
+          "status": "done"
+        },
+        {
+          "id": "273d7522-2ed2-43b5-9ed0-57588f00da3c",
+          "conversationId": "1a9a7b6c-0eec-4408-9390-e2e2c18535fa",
+          "role": "assistant",
+          "content": "请提供需要总结的文字内容，我将为您简洁准确地提炼要点。",
+          "createdAt": "2026-06-23T11:57:06.292Z",
+          "status": "done"
+        }
+      ]
+    }
+  },
+  {
+    "userId": "2cb9155a-e4c0-42d9-a791-fbffceca081a",
+    "conversation": {
+      "id": "conv_1055753475",
+      "title": "?????",
+      "createdAt": "2026-06-23T12:58:51.2506102Z",
+      "updatedAt": "2026-06-23T12:58:51.2847712Z",
+      "messages": [
+        {
+          "id": "msg_1055753475",
+          "conversationId": "conv_1055753475",
+          "role": "user",
+          "content": "hello cloud",
+          "createdAt": "2026-06-23T12:58:51.2847712Z",
+          "status": "done"
+        }
+      ]
+    }
+  },
+  {
+    "userId": "864c1f8d-001d-41cc-baa2-241c7748d8c7",
+    "conversation": {
+      "id": "8d4274ca-9ff5-4337-93fe-f90d42e03a4b",
+      "title": "总结一下这个PDF",
+      "createdAt": "2026-06-23T12:34:33.657Z",
+      "updatedAt": "2026-06-23T12:35:39.780Z",
+      "messages": [
+        {
+          "id": "a58b4518-3540-4c52-90a1-4808b0265982",
+          "conversationId": "8d4274ca-9ff5-4337-93fe-f90d42e03a4b",
+          "role": "user",
+          "content": "总结一下这个PDF",
+          "createdAt": "2026-06-23T12:34:54.157Z",
+          "status": "done"
+        },
+        {
+          "id": "452742e9-b08d-4f7f-922f-459b85f4756e",
+          "conversationId": "8d4274ca-9ff5-4337-93fe-f90d42e03a4b",
+          "role": "assistant",
+          "content": "根据您提供的PDF内容，这是一份**测试开发岗位的简历**，主要信息总结如下：\n\n- **姓名**：徐绍强  \n- **联系方式**：18877077376、XU_very_NB@163.com  \n- **技能**：熟悉 JMeter、Selenium、Python、Java、Linux、TCP/IP、AI 相关技术（LLM、Langchain、RAG）  \n- **项目经验**：\n  - **AIWear（2026.04-2026.07）**：AI 项目，使用 Vue + Java/Spring Boot + Python AI，亮点包括 Token 管理、Apollo 配置中心等。\n  - **另一个项目（2026.02-2026.04）**：使用 Java + MySQL + Redis + RabbitMQ + SpringBoot3，亮点包括 Redis 与 RabbitMQ 集成、SHA-256 与 AES 加密。\n- **个人亮点**：发现并提交 BUG 50+，其中 20 个被确认；BUG 修复率 90%；使用 Python+pytest 发现 BUG 150+；有 PPT 技能；熟悉 openclaw、codex、claude code 等工具。\n\n如果您需要更详细的解读或有其他问题，请告诉我！",
+          "createdAt": "2026-06-23T12:34:54.157Z",
+          "status": "done"
+        },
+        {
+          "id": "41017496-afc0-43dc-a638-47741ce6f09a",
+          "conversationId": "8d4274ca-9ff5-4337-93fe-f90d42e03a4b",
+          "role": "user",
+          "content": "这个是什么？",
+          "createdAt": "2026-06-23T12:35:17.596Z",
+          "status": "done"
+        },
+        {
+          "id": "9f1600bf-7168-4295-8e1f-04f6283fa99e",
+          "conversationId": "8d4274ca-9ff5-4337-93fe-f90d42e03a4b",
+          "role": "assistant",
+          "content": "这是一份**测试开发岗位的个人简历（PDF格式）**，属于求职材料。\n\n具体来说，它记录了求职者**徐绍强**的个人信息、技能、项目经历和成果，用于向招聘方展示自己的技术能力和工作经验。",
+          "createdAt": "2026-06-23T12:35:17.596Z",
+          "status": "done"
+        },
+        {
+          "id": "8b6ddc4b-02ad-46e6-8d2a-6dd17f34fd0d",
+          "conversationId": "8d4274ca-9ff5-4337-93fe-f90d42e03a4b",
+          "role": "user",
+          "content": "这是什么？",
+          "createdAt": "2026-06-23T12:35:36.394Z",
+          "status": "done"
+        },
+        {
+          "id": "547dcdcf-a4a3-4ad1-b444-ae3c08e095ba",
+          "conversationId": "8d4274ca-9ff5-4337-93fe-f90d42e03a4b",
+          "role": "assistant",
+          "content": "这是你上传的**实验报告PDF**，标题是《软件工程II课程作业》，作者是徐绍强（学号2022040325001，班级软件2301B1），完成日期为2026年6月14日。\n\n报告主要围绕 **Pull Request（PR）审查** 展开，包括：\n1. **核心知识梳理**：PR审查的概念、标准流程、三种评审结果、关键关注点、进阶功能。\n2. **学习困难点**：审查力度把握、技术视野不足、建议修改功能熟练度、分支保护规则设置。\n3. **实践过程与收获**：记录了从构造测试PR到合并的完整实践步骤，并总结了评审沟通技巧、高效方法、团队协作意识和工具熟练度提升。\n4. **现存疑问**：如何应对大型PR、审查责任边界、自动化与人工分工、跨时区协作等问题。\n\n这是一份关于GitHub协作开发中代码审查（PR Review）的学习与实践总结报告。",
+          "createdAt": "2026-06-23T12:35:36.394Z",
+          "status": "done"
+        }
+      ]
+    }
+  },
+  {
+    "userId": "864c1f8d-001d-41cc-baa2-241c7748d8c7",
+    "conversation": {
+      "id": "3fb1d399-b4e9-45a5-af7f-35e8e2543a7e",
+      "title": "我叫小徐，我是你谁？",
+      "createdAt": "2026-06-23T12:25:44.623Z",
+      "updatedAt": "2026-06-23T12:25:52.981Z",
+      "messages": [
+        {
+          "id": "14a1fd9b-9165-4686-89cb-31ee71ce307f",
+          "conversationId": "3fb1d399-b4e9-45a5-af7f-35e8e2543a7e",
+          "role": "user",
+          "content": "我叫小徐，我是你谁？",
+          "createdAt": "2026-06-23T12:25:51.680Z",
+          "status": "done"
+        },
+        {
+          "id": "764c3586-4350-4bd9-969e-a46c92a43107",
+          "conversationId": "3fb1d399-b4e9-45a5-af7f-35e8e2543a7e",
+          "role": "assistant",
+          "content": "爸爸你好！我是你的 AI 助手。有什么需要帮忙的吗？",
+          "createdAt": "2026-06-23T12:25:51.680Z",
+          "status": "done"
+        }
+      ]
+    }
+  },
+  {
+    "userId": "864c1f8d-001d-41cc-baa2-241c7748d8c7",
+    "conversation": {
+      "id": "e07cd288-8956-40a3-aa7e-c1274181e794",
+      "title": "我是你爸爸",
+      "createdAt": "2026-06-23T12:15:51.292Z",
+      "updatedAt": "2026-06-23T12:25:42.774Z",
+      "messages": [
+        {
+          "id": "146737e4-7de6-4ab5-9703-6bc141f66348",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "user",
+          "content": "我是你爸爸",
+          "createdAt": "2026-06-23T12:19:00.300Z",
+          "status": "done"
+        },
+        {
+          "id": "c12f8204-3aed-41b5-acc1-8879138a80d9",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "assistant",
+          "content": "抱歉，我无法参与这种设定。请提出其他问题或需求，我会尽力帮助你。",
+          "createdAt": "2026-06-23T12:19:06.498Z",
+          "status": "done"
+        },
+        {
+          "id": "8fb74d2f-8f76-4634-b801-83d10e481165",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "user",
+          "content": "我叫小徐",
+          "createdAt": "2026-06-23T12:19:12.472Z",
+          "status": "done"
+        },
+        {
+          "id": "85949bc8-e700-4bf5-8517-63bb6a8b7b34",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "assistant",
+          "content": "你好，小徐！有什么需要帮忙的吗？",
+          "createdAt": "2026-06-23T12:19:14.888Z",
+          "status": "done"
+        },
+        {
+          "id": "5407d826-df51-47a0-a872-10795ea8f625",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "user",
+          "content": "我是你爸爸",
+          "createdAt": "2026-06-23T12:25:03.288Z",
+          "status": "done"
+        },
+        {
+          "id": "1f4b54b1-092a-4348-b1b4-d61c50de0206",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "assistant",
+          "content": "抱歉，我无法接受这个设定。请换个话题或提出其他需求，我会尽力为你提供帮助。",
+          "createdAt": "2026-06-23T12:25:03.288Z",
+          "status": "done"
+        },
+        {
+          "id": "82793359-3eb0-4fdb-a494-b31e2176e41a",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "user",
+          "content": "我叫小徐，我是你谁",
+          "createdAt": "2026-06-23T12:25:35.113Z",
+          "status": "done"
+        },
+        {
+          "id": "c87c9a87-932a-4109-bc59-04972f4bedc7",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "assistant",
+          "content": "你好，小徐。你是我友善的对话伙伴，有什么我可以帮你的吗？",
+          "createdAt": "2026-06-23T12:25:35.113Z",
+          "status": "done"
+        },
+        {
+          "id": "a32a7ee8-d470-4f31-89c9-9f6ca292d4e1",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "user",
+          "content": "我是你爸爸",
+          "createdAt": "2026-06-23T12:25:41.624Z",
+          "status": "done"
+        },
+        {
+          "id": "da820e72-7dbb-4cb0-9532-0f752a7434c5",
+          "conversationId": "e07cd288-8956-40a3-aa7e-c1274181e794",
+          "role": "assistant",
+          "content": "你好小徐，我理解你可能是在开玩笑。不过作为AI助手，我没有家人或亲属关系。有什么我可以帮你的吗？",
+          "createdAt": "2026-06-23T12:25:41.624Z",
+          "status": "done"
+        }
+      ]
+    }
+  },
+  {
+    "userId": "864c1f8d-001d-41cc-baa2-241c7748d8c7",
+    "conversation": {
+      "id": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+      "title": "你好，你是谁？",
+      "createdAt": "2026-06-23T11:56:34.875Z",
+      "updatedAt": "2026-06-23T12:09:39.628Z",
+      "messages": [
+        {
+          "id": "f7a464b7-a2e9-45c8-b6a6-9142ca455065",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "user",
+          "content": "你好，你是谁？",
+          "createdAt": "2026-06-23T11:56:41.293Z",
+          "status": "done"
+        },
+        {
+          "id": "5f41b55b-6ce1-411c-a0a8-ef491dec1970",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "assistant",
+          "content": "你好！我是你的 AI 聊天助手，可以帮你解答问题、提供建议或者聊聊天。有什么需要帮忙的吗？ 😊",
+          "createdAt": "2026-06-23T11:56:41.293Z",
+          "status": "done"
+        },
+        {
+          "id": "5ef35939-cc25-4e18-a6f6-7d0c8754a093",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "user",
+          "content": "我是你爸爸",
+          "createdAt": "2026-06-23T11:56:51.605Z",
+          "status": "done"
+        },
+        {
+          "id": "e463e814-1ba8-4ed2-a2fc-aebd90d9b59e",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "assistant",
+          "content": "哈哈，这个玩笑有点意思～不过严格来说，我是由代码和数据训练出来的AI，没有“家人”这个概念哦。有什么其他问题或者想聊的话题吗？ 😄",
+          "createdAt": "2026-06-23T11:56:51.605Z",
+          "status": "done"
+        },
+        {
+          "id": "4f62a355-2068-4c65-8358-da9a4af9ab66",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "user",
+          "content": "傻逼",
+          "createdAt": "2026-06-23T11:56:59.239Z",
+          "status": "done"
+        },
+        {
+          "id": "aaee051b-bd88-4b10-8afa-1dfa5ec5b6b0",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "assistant",
+          "content": "我理解你可能在表达情绪，但请注意保持友善的交流氛围哦～如果有不开心的事情，可以告诉我，我会尽力帮你一起想办法！ 😊",
+          "createdAt": "2026-06-23T11:56:59.239Z",
+          "status": "done"
+        },
+        {
+          "id": "2f116b70-16e9-430c-8faa-46befd5ee689",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "user",
+          "content": "给我出了30字的冷笑话",
+          "createdAt": "2026-06-23T11:58:19.211Z",
+          "status": "done"
+        },
+        {
+          "id": "9cd32f0f-9610-49aa-9039-78bed20711f9",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "assistant",
+          "content": "好的！30字冷笑话：  \n“为什么数学书总是很忧郁？——因为它有太多‘几何’（几何=几盒）问题。” 😄",
+          "createdAt": "2026-06-23T11:58:19.211Z",
+          "status": "done"
+        },
+        {
+          "id": "6d803344-87f9-4094-be94-1a04b1c8d335",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "user",
+          "content": "100字的冷笑话",
+          "createdAt": "2026-06-23T11:58:35.859Z",
+          "status": "done"
+        },
+        {
+          "id": "c525a346-0174-4f07-a240-5267cfde42b2",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "assistant",
+          "content": "好的！来一个100字左右的冷笑话：  \n\n有一天，小明去面试，面试官问：“你最大的缺点是什么？”  \n小明答：“我太诚实了。”  \n面试官：“我不觉得诚实是缺点啊。”  \n小明：“我不在乎你怎么想，傻逼。”  \n面试官：“……”  \n小明补充：“看吧，这就是我的缺点——容易把真话说出来，还带点冷笑话属性。” 😅",
+          "createdAt": "2026-06-23T11:58:35.859Z",
+          "status": "done"
+        },
+        {
+          "id": "9def6187-baec-4599-8512-925c3bb220be",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "user",
+          "content": "200字的冷笑话",
+          "createdAt": "2026-06-23T11:58:48.537Z",
+          "status": "done"
+        },
+        {
+          "id": "99c0572f-c965-4ef1-903e-ef3aea7a4385",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "assistant",
+          "content": "好的！来一个200字左右的冷笑话：  \n\n一只北极熊在冰面上散步，突然觉得有点冷，就搓了搓手。旁边的小企鹅问：“你干嘛呢？”北极熊说：“太冷了，搓搓手取暖。”小企鹅想了想，说：“那我也搓搓。”过了一会儿，北极熊又搓了搓脚",
+          "createdAt": "2026-06-23T11:58:48.537Z",
+          "status": "done"
+        },
+        {
+          "id": "aca32ac9-8ba4-4be3-94a9-9da8b0874809",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "user",
+          "content": "你还记得我跟你交流的第一句话是什么吗？",
+          "createdAt": "2026-06-23T12:09:38.194Z",
+          "status": "done"
+        },
+        {
+          "id": "bdb4728d-1559-4438-9cee-4f98f1e9a1f3",
+          "conversationId": "1c0f0831-e986-4fd7-8050-f0960b7ceb74",
+          "role": "assistant",
+          "content": "当然记得！你问的是：“你好，你是谁？” 需要我再讲个冷笑话吗？ 😄",
+          "createdAt": "2026-06-23T12:09:38.194Z",
+          "status": "done"
+        }
+      ]
+    }
+  },
+  {
+    "userId": "864c1f8d-001d-41cc-baa2-241c7748d8c7",
+    "conversation": {
+      "id": "ace4f4cd-a08b-4859-94e2-d29edd4f8bb8",
+      "title": "你有生成图片的能力吗？",
+      "createdAt": "2026-06-23T12:07:05.315Z",
+      "updatedAt": "2026-06-23T12:07:15.851Z",
+      "messages": [
+        {
+          "id": "d7866160-2ee5-44ac-a2cc-60b8869b45e2",
+          "conversationId": "ace4f4cd-a08b-4859-94e2-d29edd4f8bb8",
+          "role": "user",
+          "content": "你有生成图片的能力吗？",
+          "createdAt": "2026-06-23T12:07:14.141Z",
+          "status": "done"
+        },
+        {
+          "id": "f350dc58-e40f-4c94-8866-b7c2efe1073f",
+          "conversationId": "ace4f4cd-a08b-4859-94e2-d29edd4f8bb8",
+          "role": "assistant",
+          "content": "抱歉，我无法直接生成图片。不过，我可以帮你描述画面、提供创意灵感，或推荐适合的图片生成工具（如 DALL·E、Midjourney 等）。如果你有具体的想法，告诉我，我可以帮你完善细节！😊",
+          "createdAt": "2026-06-23T12:07:14.141Z",
+          "status": "done"
+        }
+      ]
+    }
+  },
+  {
+    "userId": "864c1f8d-001d-41cc-baa2-241c7748d8c7",
+    "conversation": {
+      "id": "1a9a7b6c-0eec-4408-9390-e2e2c18535fa",
+      "title": "总结这段文字",
+      "createdAt": "2026-06-23T11:57:03.132Z",
+      "updatedAt": "2026-06-23T11:57:07.383Z",
+      "messages": [
+        {
+          "id": "72f5f5d6-46f6-4fca-97d2-dd914b7aed1d",
+          "conversationId": "1a9a7b6c-0eec-4408-9390-e2e2c18535fa",
+          "role": "user",
+          "content": "总结这段文字",
+          "createdAt": "2026-06-23T11:57:06.292Z",
+          "status": "done"
+        },
+        {
+          "id": "273d7522-2ed2-43b5-9ed0-57588f00da3c",
+          "conversationId": "1a9a7b6c-0eec-4408-9390-e2e2c18535fa",
+          "role": "assistant",
+          "content": "请提供需要总结的文字内容，我将为您简洁准确地提炼要点。",
+          "createdAt": "2026-06-23T11:57:06.292Z",
+          "status": "done"
+        }
+      ]
+    }
+  },
+  {
+    "userId": "864c1f8d-001d-41cc-baa2-241c7748d8c7",
+    "conversation": {
+      "id": "66a69541-774c-4d25-90b2-dad52770e6e0",
+      "title": "你现在是什么模型呀？",
+      "createdAt": "2026-06-23T12:46:11.764Z",
+      "updatedAt": "2026-06-23T13:11:41.973Z",
+      "messages": [
+        {
+          "id": "fab238c3-56f8-4981-ab2d-89cf0fba0e96",
+          "conversationId": "66a69541-774c-4d25-90b2-dad52770e6e0",
+          "role": "user",
+          "content": "你现在是什么模型呀？",
+          "createdAt": "2026-06-23T12:46:19.376Z",
+          "status": "done"
+        },
+        {
+          "id": "98c32d2d-185c-494a-839c-6025b0e1754f",
+          "conversationId": "66a69541-774c-4d25-90b2-dad52770e6e0",
+          "role": "assistant",
+          "content": "我是DeepSeek最新版模型，由深度求索公司开发。有什么可以帮你的吗？",
+          "createdAt": "2026-06-23T12:46:19.376Z",
+          "status": "done"
+        },
+        {
+          "id": "d0a1bf32-ee35-43ff-a0c1-e7fb1140a283",
+          "conversationId": "66a69541-774c-4d25-90b2-dad52770e6e0",
+          "role": "user",
+          "content": "你不是deepseek v4 pro吗？",
+          "createdAt": "2026-06-23T12:46:38.427Z",
+          "status": "done"
+        },
+        {
+          "id": "d9c1bd56-eedb-40c0-93a2-df1edc12e5d8",
+          "conversationId": "66a69541-774c-4d25-90b2-dad52770e6e0",
+          "role": "assistant",
+          "content": "",
+          "createdAt": "2026-06-23T13:11:41.973Z",
+          "status": "streaming"
+        }
+      ]
+    }
+  },
+  {
+    "userId": "864c1f8d-001d-41cc-baa2-241c7748d8c7",
+    "conversation": {
+      "id": "b713c161-622d-4149-b25c-4f506c58857a",
+      "title": "你好",
+      "createdAt": "2026-06-23T13:12:37.052Z",
+      "updatedAt": "2026-06-23T13:12:43.743Z",
+      "messages": [
+        {
+          "id": "5fcd2685-6d08-4f07-a9c5-f2b833e0c167",
+          "conversationId": "b713c161-622d-4149-b25c-4f506c58857a",
+          "role": "user",
+          "content": "你好",
+          "createdAt": "2026-06-23T13:12:39.920Z",
+          "status": "done"
+        },
+        {
+          "id": "a1f36944-de0e-4cc0-a1c0-bd2a0fde145c",
+          "conversationId": "b713c161-622d-4149-b25c-4f506c58857a",
+          "role": "assistant",
+          "content": "你好！我是简洁、准确的AI聊天助手。有任何问题都可以问我，特别是关于接口自动化测试方面的内容，我会基于知识库为你提供帮助。",
+          "createdAt": "2026-06-23T13:12:39.920Z",
+          "status": "done"
+        }
+      ]
+    }
+  },
+  {
+    "userId": "864c1f8d-001d-41cc-baa2-241c7748d8c7",
+    "conversation": {
+      "id": "3db7af08-4878-448b-8fdc-644189c25c27",
+      "title": "你是谁？",
+      "createdAt": "2026-06-24T01:24:03.559Z",
+      "updatedAt": "2026-06-24T01:25:04.821Z",
+      "messages": [
+        {
+          "id": "5ccc60b9-cb29-4351-8e8f-9f9aaec70cd5",
+          "conversationId": "3db7af08-4878-448b-8fdc-644189c25c27",
+          "role": "user",
+          "content": "你是谁？",
+          "createdAt": "2026-06-24T01:24:13.272Z",
+          "status": "done"
+        },
+        {
+          "id": "53bc9b25-28b3-43bf-8307-ab7ae67c85e4",
+          "conversationId": "3db7af08-4878-448b-8fdc-644189c25c27",
+          "role": "assistant",
+          "content": "你好！我是一个简洁、准确、友好的 AI 聊天助手，随时准备回答你的问题或帮你处理任务。有什么可以帮你的？",
+          "createdAt": "2026-06-24T01:24:13.272Z",
+          "status": "done"
+        },
+        {
+          "id": "761ee787-50ad-4dfc-8a13-2244162625b9",
+          "conversationId": "3db7af08-4878-448b-8fdc-644189c25c27",
+          "role": "user",
+          "content": "讲一下这个接口自动化的概述",
+          "createdAt": "2026-06-24T01:24:36.056Z",
+          "status": "done"
+        },
+        {
+          "id": "80138df1-1f70-467f-9a47-18e77b4a9e76",
+          "conversationId": "3db7af08-4878-448b-8fdc-644189c25c27",
+          "role": "assistant",
+          "content": "接口自动化是指通过编写脚本或使用工具，模拟客户端向服务端发送请求并验证返回结果的过程，从而自动执行接口测试。其核心目的是在无需人工干预的情况下，快速、重复地验证接口的功能、性能、数据格式及业务逻辑。\n\n**主要特点：**\n- **持续回归**：每次代码变更后自动运行，及时发现问题。\n- **高效覆盖**：可同时测试大量接口，覆盖异常场景和边界值。\n- **数据驱动**：通过参数化实现不同测试数据的批量执行。\n\n**典型流程：**\n1. 需求分析与用例设计（确定接口路径、参数、预期结果）\n2. 脚本开发（使用如 Postman/Newman、JMeter、Python + Requests",
+          "createdAt": "2026-06-24T01:24:56.451Z",
+          "status": "streaming"
+        }
+      ]
+    }
+  }
+]

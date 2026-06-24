@@ -1,0 +1,37 @@
+[
+  {
+    "id": "8aafda7d-6d64-4e57-a9ac-2eb154f976a9",
+    "username": "test_80526562",
+    "passwordHash": "d65202c27c68f97a2eeb6871d083a4866c2cbe6a2ddf1d9a598f79c6047a198bafd2cc371142d14386d2c0126e949f2c6f57e2246eda4cfc241c34426cc40ae7",
+    "passwordSalt": "22716184638b45adddac68d3327bf6b4",
+    "createdAt": "2026-06-23T12:50:59.336Z"
+  },
+  {
+    "id": "864c1f8d-001d-41cc-baa2-241c7748d8c7",
+    "username": "zhangsan",
+    "passwordHash": "5f6d0c67be9e6b4c37766c83c73e9ac0769aa26aaf8509c085f3aea83b0fec2035645d1993fcd4fa30c55e195dc0341f70c281c4cb994c9b1e81a74a11b35bad",
+    "passwordSalt": "385e0d8eb8b42c7b0973dcef98cdb163",
+    "createdAt": "2026-06-23T12:52:31.241Z"
+  },
+  {
+    "id": "12a313e1-a76b-4077-be09-cf965ac9fe31",
+    "username": "lisi",
+    "passwordHash": "5450e45c9b89bf575b5934a9331257a48f634a2a1598aab7649eb5ca413dd8f840948c6b0f57ae35ee3d3dc93f25dbfd96e058c7229ce2fb783add525ecd13de",
+    "passwordSalt": "a4fe4778207450ab8260056df805c9c4",
+    "createdAt": "2026-06-23T12:53:28.938Z"
+  },
+  {
+    "id": "2cb9155a-e4c0-42d9-a791-fbffceca081a",
+    "username": "sync_1055753475",
+    "passwordHash": "c64680c49d7be4328bc478bb26f97219fc763a9e628bb5b2160ee396c4ad9b369ca96c6cdee2f07b6a2f3d82826f3d90a20046152494118e57e2938cbd777d81",
+    "passwordSalt": "b901ff2b91fda7112ab5c11e3d4d4d45",
+    "createdAt": "2026-06-23T12:58:51.174Z"
+  },
+  {
+    "id": "e1f3cfce-f9b5-48a3-ae21-b41cf81bc893",
+    "username": "kb_1524210832",
+    "passwordHash": "052dbbe82f43f5805e8fa0463f595256925602061d13cefadb9f8cb24ec395685baac1581b0291ff4fb2910e060892da43401989c010972a1992e6a7f9c71fb0",
+    "passwordSalt": "9649e666b6d33a0ab05f132e5469a238",
+    "createdAt": "2026-06-23T13:08:42.631Z"
+  }
+]
